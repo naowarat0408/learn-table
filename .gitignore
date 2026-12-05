@@ -1,0 +1,19 @@
+# Dependencies & build
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment & sensitive credentials (DO NOT COMMIT)
+.env
+.env.*
+!.env.example
+Github.md
+Filebase.md
+
+# Firebase & IDE
+.firebase/
+firebase-debug.log*
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
